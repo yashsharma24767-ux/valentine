@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For My Valentine 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <div class="container">
+
+    <img src="photo.jpg" width="200" style="border-radius:15px; margin-bottom:15px;">
+
+    <h1>Happy Valentine’s Day ❤️</h1>
+    <h2>For my jaan ❤️</h2>
+
+    <p>
+        Tumhari smile meri duniya bright kar deti hai ✨  
+        Ye chhoti si website sirf tumhare liye 💕
+    </p>
+
+    <button onclick="showLove()">Click karo jaan 💌</button>
+
+    <p id="surprise"></p>
+</div>
+
+    <script>
+        function showLove() {
+            document.getElementById("surprise").innerText =
+            "I love you more than words can explain ajj hamme 1 saal shi bhi jada hone wala hai sath mai reheke meri jaan nearly 2 years and jo sab kuch hamne kiya shat mai and bohut kuch nahi kiya bas bolungaa it was ffun ye to bas shuruwat hai puri zindagi apko satane walu hu babe and yeah once again i love you so much muah";
+        }
+    </script>
+
+<audio autoplay loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
